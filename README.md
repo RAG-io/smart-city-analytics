@@ -1,8 +1,4 @@
-# 🌆 Smart City Cloud Analytics  
-**Author:** RAG-io  
-**Year:** 2025  
-**Tech Stack:** Python · Flask · Plotly · Cloud Ready · Big Data Ready  
-
+# Smart City Cloud Analytics  
 Smart City Cloud Analytics is a modular and cloud-ready data analytics platform  
 designed to analyze multiple Smart-City datasets such as Air Quality, Crime  
 Statistics, and ICT Infrastructure.  
@@ -11,7 +7,7 @@ extensibility for cloud services, Spark, streaming pipelines, and more.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 rag-smart-city/
@@ -19,101 +15,71 @@ rag-smart-city/
 │   ├── app.py                # Main server file
 │   ├── templates/            # HTML templates
 │   └── static/               # CSS, JS, images
-│
 ├── data/                     # Raw CSV datasets
-│   ├── AirQuality.csv
-│   ├── crime.csv
-│   └── ICT_Subdimension_Dataset.csv
-│
-├── cloud/                    # Cloud integration modules (AWS/GCP/Azure) 
-│
-├── scripts/                  # ETL, preprocessing, Spark jobs
-│
-├── notebooks/                # Jupyter notebooks
-│
-├── processed/                # Cleaned/transformed output data
-│
-├── LICENSE                   # MIT License (your name)
-├── run_local.bat             # Windows run script
+├── LICENSE                   # MIT License
 └── README.md                 # Documentation
 ```
 
 ---
 
-## ⚙️ Installation & Setup
+## Installation & Setup
 
-### 1️⃣ Create Virtual Environment
+### 1. Clone the Repository
+```bash
+git clone https://github.com/RAG-io/smart-city-analytics.git
+cd smart-city-analytics
+````
+
+### 2. Set Up Virtual Environment
+
+Create the virtual environment:
+
 ```bash
 python -m venv .venv
 ```
 
-### 2️⃣ Activate Virtual Environment  
-Windows:
+Activate the Virtual Environment:
+
+**Linux & macOS:**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows:**
+
 ```bash
 .\.venv\Scripts\activate
 ```
 
-### 3️⃣ Install Dependencies
+### 3. Install Requirements
+
 ```bash
-pip install flask pandas numpy plotly pyarrow
+pip install -r requirements.txt
 ```
 
-### 4️⃣ Run the Application
+### 4. Run the Application
 
-Option A — Using batch file:
-```bash
-run_local.bat
-```
-
-Option B — Manually:
 ```bash
 cd app
 python app.py
 ```
 
-Open in browser:
-```
+The application will be accessible at:
 http://127.0.0.1:5000
-```
 
 ---
 
-## 🌟 Features
+## Features
 
-- 📊 Interactive dashboards using Plotly  
-- 🌫️ Air Quality analytics  
-- 🚔 Crime data visualization  
-- 🌐 ICT infrastructure insights  
-- 🔧 Modular architecture — easy to extend  
-- ☁️ Cloud-ready design (AWS/GCP/Azure)  
-- ⚡ Ready for Big Data (Spark, Kafka, ETL Pipelines)
+- Interactive dashboards using Plotly  
+- Air Quality analytics  
+- Crime data visualization  
+- ICT infrastructure insights  
 
 ---
-
-## 🧪 Possible Future Enhancements
-
-- AWS S3 integration for data storage  
-- PySpark-based data processing  
-- Real-time streaming using Kafka  
-- User authentication system  
-- Admin dashboard for managing datasets  
-- Auto-refreshing dashboards  
-- Docker deployment  
-- CI/CD pipeline (GitHub Actions)
-
----
-
-## 📝 License
+## License
 
 This project is licensed under the **MIT License**.  
 The LICENSE file contains full licensing details and required credits.
-
----
-
-## ✨ Author
-
-**RAG-io**  
-2025
-
----
 
