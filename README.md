@@ -109,11 +109,3 @@ This project is licensed under the **MIT License**.
 The LICENSE file contains full licensing details and required credits.
 
 ---
-
-## ✨ Author
-
-**RAG-io**  
-2025
-
----
-
